@@ -1,0 +1,17 @@
+Utenzi wa Rasi 'lGhuli, Stanza 29, Line 4: "wa-ju-a-o taf-si-ri"
+Lexical reading: 4·3, P₁=3, P₂=6, G-lex = 2.
+Auditory reading: 4·3, P₁=3, P₂=6, G-aud = 2, delta —.
+Instrumental reading: 3·4, P₁=2, P₂=6, G-inst = 2, delta −P₁=3, +P₁=2 (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (246 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-2.33 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The instrumental reading diverges from the auditory reading: position(s) [3] annotated by ear are not designated by the instrument, their detrended F0 mean being either below the declination or lower than that of an adjacent syllable; and position(s) [2] are designated by the instrument without having been annotated by ear. The divergence is recorded and the annotation is not revised, in accordance with the rule of non-revision stated in section 9.2.3. Fundamental frequency is one of three parameters and is not decisive on its own; the durations and intensities given below are reported whether or not they agree with it.
+
+Per-syllable measurements:
+  1 wa     250 ms†  F0 -0.16 st  peak + 94 ms  intensity  61.7 dB
+  2 ju     169 ms   F0 +0.75 st  peak +151 ms  intensity  76.2 dB
+  3 a      219 ms   F0 +0.21 st  peak +  1 ms  intensity  81.8 dB
+  4 o      200 ms   F0 -1.76 st  peak +  4 ms  intensity  73.1 dB
+  5 taf    289 ms   F0 -1.02 st  peak + 62 ms  intensity  62.3 dB
+  6 si     340 ms   F0 +1.86 st  peak + 90 ms  intensity  72.7 dB
+  7 ri     449 ms†  F0 -0.95 st  peak + 28 ms  intensity  53.5 dB

@@ -26,9 +26,16 @@ The recordings of folders 1 to 5 are also stored here, next to the scripts that 
 4_Dua_ya_Kuombea_Mvua/     4 scripts   shairi meter     book sections 9.6.1 and 9.6.4
 5_Uwongo/                  3 scripts   shairi meter     book sections 9.6.3 and 9.6.4
 6_Kiswahili/               6 scripts   shairi meter     book sections 9.3.1, 9.6.2 and 9.6.4
+figures/                   34 figures  the reference figures of the book, with their captions
 ```
 
 Each folder is named after the recording it contains, without its extension, and has its own README. That README describes the poem and its source edition, and lists for each script the line it measures, its lexical and auditory readings, and the page of the printed book where its figure appears.
+
+## Reference figures
+
+The folder `figures/` holds the 34 figures of the book at full resolution (PNG, 300 dpi), each with its caption, in subfolders named after the six case studies. In the printed book, the figures had to be reduced to fit the page; here they can be read in full detail.
+
+These are the reference figures. The scripts never write into this folder: each script writes its own figure in the folder of its case study, next to itself. Anyone who runs the scripts can therefore compare the figures they obtain with the reference figures, and so verify every acoustic result of the book.
 
 ## Installation
 

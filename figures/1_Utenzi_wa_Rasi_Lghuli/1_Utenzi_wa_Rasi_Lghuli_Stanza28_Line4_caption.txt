@@ -1,0 +1,18 @@
+Utenzi wa Rasi 'lGhuli, Stanza 28, Line 4: "ku-tu-nga kwa u-sha-i-ri"
+Lexical reading: 3·5, P₁=2, P₂=7, G-lex = 2.
+Auditory reading: 3·5, P₁=2, P₂=7, G-aud = 2, delta —.
+Instrumental reading: 2·6, P₁=1, P₂=8, G-inst = 2, delta −P₁=2, −P₂=7, +P₁=1, +P₂=8 (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (246 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-4.04 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The instrumental reading diverges from the auditory reading: position(s) [2, 7] annotated by ear are not designated by the instrument, their detrended F0 mean being either below the declination or lower than that of an adjacent syllable; and position(s) [1, 8] are designated by the instrument without having been annotated by ear. The divergence is recorded and the annotation is not revised, in accordance with the rule of non-revision stated in section 9.2.3. Fundamental frequency is one of three parameters and is not decisive on its own; the durations and intensities given below are reported whether or not they agree with it.
+
+Per-syllable measurements:
+  1 ku     200 ms†  F0 +2.63 st  peak +100 ms  intensity  57.8 dB
+  2 tu     219 ms   F0 +1.28 st  peak + 58 ms  intensity  71.7 dB
+  3 nga    179 ms   F0 -1.77 st  peak +171 ms  intensity  69.9 dB
+  4 kwa    100 ms   F0 -1.21 st  peak + 65 ms  intensity  62.7 dB
+  5 u       89 ms   F0 -2.27 st  peak + 89 ms  intensity  77.2 dB
+  6 sha    240 ms   F0 -0.72 st  peak +143 ms  intensity  68.6 dB
+  7 i      210 ms   F0 +0.63 st  peak +107 ms  intensity  76.8 dB
+  8 ri     319 ms†  F0 +1.03 st  peak +100 ms  intensity  55.8 dB

@@ -2,6 +2,9 @@
 *.png
 *_caption*.txt
 
+# Except the reference figures of the book
+!figures/**
+
 # System files
 .DS_Store
 __pycache__/

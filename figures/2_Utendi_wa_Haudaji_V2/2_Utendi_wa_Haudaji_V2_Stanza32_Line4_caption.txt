@@ -1,0 +1,18 @@
+Utendi wa Haudaji, Stanza 32, Line 4: "ku-la ya-mbo mo-ya-mo-ya"
+Lexical reading: 2·2·2·2, P₁=1, P₂=3, P₃=5, P₄=7, G-lex = 4.
+Auditory reading: 2·2·2·2, P₁=1, P₂=3, P₃=5, P₄=7, G-aud = 4, delta —.
+Instrumental reading: 2·2·4, P₁=1, P₂=3, P₃=8, G-inst = 3, delta −P₃=5, −P₄=7, +P₃=8 (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (230 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-3.53 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The instrumental reading diverges from the auditory reading: position(s) [5, 7] annotated by ear are not designated by the instrument, their detrended F0 mean being either below the declination or lower than that of an adjacent syllable; and position(s) [8] are designated by the instrument without having been annotated by ear. The divergence is recorded and the annotation is not revised, in accordance with the rule of non-revision stated in section 9.2.3. Fundamental frequency is one of three parameters and is not decisive on its own; the durations and intensities given below are reported whether or not they agree with it.
+
+Per-syllable measurements:
+  1 ku     120 ms†  F0 +1.95 st  peak + 89 ms  intensity  51.4 dB
+  2 la     150 ms   F0 +0.12 st  peak +  3 ms  intensity  77.3 dB
+  3 ya     259 ms   F0 +0.63 st  peak +148 ms  intensity  76.2 dB
+  4 mbo    159 ms   F0 -0.54 st  peak +  0 ms  intensity  71.8 dB
+  5 mo     199 ms   F0 -1.21 st  peak +191 ms  intensity  70.1 dB
+  6 ya     170 ms   F0 -0.93 st  peak +169 ms  intensity  70.8 dB
+  7 mo     180 ms   F0 +0.52 st  peak + 83 ms  intensity  72.7 dB
+  8 ya     399 ms†  F0 +0.62 st  peak +226 ms  intensity  60.8 dB

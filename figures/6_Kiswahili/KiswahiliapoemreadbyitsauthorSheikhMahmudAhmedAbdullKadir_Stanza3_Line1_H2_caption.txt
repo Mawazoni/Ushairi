@@ -1,0 +1,18 @@
+Kiswahili!!, Stanza 3, Line 1, H2: "wa-la si-na pu-ngu-wa-ni"
+Lexical reading: 2·2·4, P₁=1, P₂=3, P₃=7, G-lex = 3.
+Auditory reading: 2·2·4, P₁=1, P₂=3, P₃=7, G-aud = 3, delta —.
+Instrumental reading: 2·2·4, P₁=1, P₂=3, P₃=7, G-inst = 3, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (123 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-1.84 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 wa     250 ms†  F0 +0.08 st  peak +116 ms  intensity  68.6 dB
+  2 la     200 ms   F0 -0.27 st  peak +  7 ms  intensity  67.0 dB
+  3 si     250 ms   F0 +3.03 st  peak + 58 ms  intensity  68.1 dB
+  4 na     149 ms   F0 +0.46 st  peak +  9 ms  intensity  64.4 dB
+  5 pu     250 ms   F0 -0.32 st  peak +110 ms  intensity  61.3 dB
+  6 ngu    149 ms   F0 -0.44 st  peak +141 ms  intensity  70.5 dB
+  7 wa     200 ms   F0 +1.38 st  peak +112 ms  intensity  73.0 dB
+  8 ni     350 ms†  F0 -1.81 st  peak +  2 ms  intensity  57.4 dB

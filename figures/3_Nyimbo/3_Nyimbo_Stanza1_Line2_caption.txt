@@ -1,0 +1,16 @@
+Hyper-fractionated Wimbo, Stanza 1, Line 2, H1: "Ku-su-bi-ri te-na"
+Lexical reading: 4·2, P₁=3, P₂=5, G-lex = 2.
+Auditory reading: 4·2, P₁=3, P₂=5, G-aud = 2, delta —.
+Instrumental reading: 4·2, P₁=3, P₂=5, G-inst = 2, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (221 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (+0.54 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 Ku     280 ms†  F0 -2.46 st  peak +216 ms  intensity  51.8 dB
+  2 su     190 ms   F0 +0.42 st  peak + 96 ms  intensity  76.1 dB
+  3 bi     250 ms   F0 +0.75 st  peak +153 ms  intensity  78.3 dB
+  4 ri     209 ms   F0 -0.44 st  peak +  3 ms  intensity  66.7 dB
+  5 te     260 ms   F0 +0.90 st  peak + 47 ms  intensity  76.0 dB
+  6 na     140 ms†  F0 -1.46 st  peak +  5 ms  intensity  74.7 dB

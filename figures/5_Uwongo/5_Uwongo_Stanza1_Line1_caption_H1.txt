@@ -1,0 +1,18 @@
+Uwongo, Stanza 1, Line 1, H1: "ka-ra-ta-si na-ku-tu-ma"
+Lexical reading: 4·4, P₁=3, P₂=7, G-lex = 2.
+Auditory reading: 4·4, P₁=3, P₂=7, G-aud = 2, delta —.
+Instrumental reading: 4·4, P₁=3, P₂=7, G-inst = 2, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (259 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-0.47 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 ka     460 ms†  F0 -2.59 st  peak +347 ms  intensity  41.1 dB
+  2 ra     179 ms   F0 -2.46 st  peak + 83 ms  intensity  68.0 dB
+  3 ta     240 ms   F0 +3.04 st  peak +219 ms  intensity  71.0 dB
+  4 si     250 ms   F0 +2.65 st  peak +156 ms  intensity  64.8 dB
+  5 na     139 ms   F0 -0.03 st  peak +  1 ms  intensity  66.4 dB
+  6 ku     150 ms   F0 -1.65 st  peak + 57 ms  intensity  64.1 dB
+  7 tu     189 ms   F0 +1.55 st  peak + 89 ms  intensity  71.5 dB
+  8 ma     399 ms†  F0 -0.81 st  peak + 18 ms  intensity  76.1 dB

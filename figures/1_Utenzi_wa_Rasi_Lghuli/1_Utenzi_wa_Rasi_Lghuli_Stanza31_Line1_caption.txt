@@ -1,0 +1,18 @@
+Utenzi wa Rasi 'lGhuli, Stanza 31, Line 1: "na-che-le-a ni m-ji-nga"
+Lexical reading: 4·4, P₁=3, P₂=7, G-lex = 2.
+Auditory reading: 4·4, P₁=3, P₂=7, G-aud = 2, delta —.
+Instrumental reading: 4·4, P₁=3, P₂=7, G-inst = 2, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (246 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-1.06 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 na     219 ms†  F0 -1.15 st  peak +184 ms  intensity  62.2 dB
+  2 che    189 ms   F0 +0.63 st  peak + 63 ms  intensity  77.6 dB
+  3 le     210 ms   F0 +0.97 st  peak + 82 ms  intensity  80.4 dB
+  4 a      150 ms   F0 -0.04 st  peak +  1 ms  intensity  75.6 dB
+  5 ni     109 ms   F0 -0.56 st  peak + 44 ms  intensity  71.5 dB
+  6 m      170 ms   F0 -1.14 st  peak + 43 ms  intensity  70.5 dB
+  7 ji     299 ms   F0 +0.52 st  peak +151 ms  intensity  74.6 dB
+  8 nga    230 ms†  F0 -0.26 st  peak + 50 ms  intensity  67.4 dB

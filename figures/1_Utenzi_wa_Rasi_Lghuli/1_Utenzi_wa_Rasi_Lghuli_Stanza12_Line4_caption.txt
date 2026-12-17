@@ -1,0 +1,18 @@
+Utenzi wa Rasi 'lGhuli, Stanza 12, Line 4: "hi-yo si-ku ya nu-shu-ri"
+Lexical reading: 2·2·4, P₁=1, P₂=3, P₃=7, G-lex = 3.
+Auditory reading: 2·2·4, P₁=1?, P₂=3, P₃=7, G-aud = 3, delta —.
+Instrumental reading: 2·2·4, P₁=1, P₂=3, P₃=7, G-inst = 3, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (246 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-2.30 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 hi     240 ms†  F0 +0.15 st  peak +138 ms  intensity  52.0 dB
+  2 yo     149 ms   F0 -0.24 st  peak +  2 ms  intensity  70.6 dB
+  3 si     340 ms   F0 +1.16 st  peak +100 ms  intensity  62.9 dB
+  4 ku     129 ms   F0 -0.62 st  peak +127 ms  intensity  65.1 dB
+  5 ya      90 ms   F0 -1.06 st  peak +  2 ms  intensity  76.1 dB
+  6 nu     150 ms   F0 -1.78 st  peak +146 ms  intensity  70.7 dB
+  7 shu    390 ms   F0 +0.80 st  peak +179 ms  intensity  69.3 dB
+  8 ri     339 ms†  F0 -0.63 st  peak +122 ms  intensity  52.7 dB

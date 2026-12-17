@@ -1,0 +1,18 @@
+Utendi wa Haudaji, Stanza 37, Line 2: "na-po-ze-wa ni a-zi-zi"
+Lexical reading: 4·4, P₁=3, P₂=7, G-lex = 2.
+Auditory reading: 4·4, P₁=3, P₂=7, G-aud = 2, delta —.
+Instrumental reading: 4·4, P₁=3, P₂=7, G-inst = 2, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (230 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-0.56 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 na     320 ms†  F0 -0.35 st  peak +191 ms  intensity  71.8 dB
+  2 po     199 ms   F0 +0.10 st  peak + 44 ms  intensity  67.6 dB
+  3 ze     229 ms   F0 +1.07 st  peak +111 ms  intensity  78.3 dB
+  4 wa     159 ms   F0 -0.26 st  peak +  4 ms  intensity  76.3 dB
+  5 ni      90 ms   F0 -0.98 st  peak + 39 ms  intensity  74.5 dB
+  6 a      189 ms   F0 -1.37 st  peak +189 ms  intensity  73.3 dB
+  7 zi     240 ms   F0 +1.18 st  peak +127 ms  intensity  76.8 dB
+  8 zi     168 ms†  F0 -0.45 st  peak + 32 ms  intensity  72.5 dB

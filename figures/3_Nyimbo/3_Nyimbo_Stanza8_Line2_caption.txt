@@ -1,0 +1,18 @@
+Wimbo wa Miti, Stanza 8, Line 2, H2: "ni-me-zi-ye ku-ta-mbu-wa"
+Lexical reading: 4·4, P₁=3, P₂=7, G-lex = 2.
+Auditory reading: 4·4, P₁=3, P₂=7, G-aud = 2, delta —.
+Instrumental reading: 4·4, P₁=3, P₂=7, G-inst = 2, delta — (against the lexical reading).
+
+Green: intensity. Blue: F0 in semitones relative to the speaker median (221 Hz), measured once over the whole recitation so that all figures share one scale. Dotted blue: the declination internal to the line (-1.20 st/s), removed before measurement. Red triangles mark the accentual nuclei established by ear; a question mark above a triangle marks a nucleus heard but judged weak. Open circles mark the measured F0 peak of each annotated nucleus, with its latency from the syllable onset. Durations are in milliseconds; a dagger marks the first and last syllables, excluded from durational comparison.
+
+The syllables the instrument designates as prominent are exactly those annotated by ear: the two readings agree on the accentual structure of this line.
+
+Per-syllable measurements:
+  1 ni     140 ms†  F0 -1.15 st  peak +133 ms  intensity  71.3 dB
+  2 me     259 ms   F0 -0.46 st  peak + 88 ms  intensity  75.5 dB
+  3 zi     270 ms   F0 +0.91 st  peak +181 ms  intensity  75.7 dB
+  4 ye     149 ms   F0 +0.69 st  peak +  0 ms  intensity  75.0 dB
+  5 ku     120 ms   F0 +0.14 st  peak + 39 ms  intensity  62.9 dB
+  6 ta     159 ms   F0 -0.23 st  peak + 54 ms  intensity  70.5 dB
+  7 mbu    299 ms   F0 +0.87 st  peak +177 ms  intensity  77.8 dB
+  8 wa     330 ms†  F0 -3.19 st  peak +  1 ms  intensity  57.0 dB
