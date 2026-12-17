@@ -6,7 +6,7 @@ In the book, these analyses belong to section 9.3.1 (the method illustrated), Ca
 
 ## The recording
 
-The recording analyzed here is the poet's own reading, deposited on Zenodo: https://zenodo.org/records/19827932. At 29 MB it is not stored in this repository. To run the scripts, download it from Zenodo and save it in this folder under the name `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav`. Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file.
+The recording analyzed here is the poet's own reading, stored in this folder as `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav` (WAV, 29 MB). Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file. A compressed MP3 copy of the same reading is deposited on Zenodo, https://zenodo.org/records/19827932; the scripts need the WAV file stored here.
 
 ## The scripts
 

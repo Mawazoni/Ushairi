@@ -39,7 +39,7 @@ The option `-v "$PWD":/ushairi` makes your folder visible inside the container: 
 docker run --rm -v "$PWD":/ushairi ushairi:1.0.0 bash -c 'for f in */*.py; do python "$f"; done'
 ```
 
-The scripts of folder 6 need the recording of *Kiswahili!!*, to be downloaded from Zenodo as explained in `6_Kiswahili/README.md`. Without it, these six scripts stop with an error and the others run normally.
+The scripts of folder 6 need the recording of *Kiswahili!!*, which is now stored in `6_Kiswahili/` of this repository. The archived image 1.0.0 does not contain it: with that image, run the scripts from your own copy of the repository, as shown above.
 
 ## Without your own copy of the repository
 

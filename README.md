@@ -55,7 +55,7 @@ python 1_Utenzi_wa_Rasi_Lghuli/Utenzi_wa_Rasi_Lghuli_Stanza28_Line4.py
 
 A script can be run from any directory: it looks for its recording in its own folder. It writes two files next to itself, the figure (PNG, 300 dpi) and its caption (plain text), and prints their names. The scripts read the recordings under the exact file names they have in this repository, so the names must not be changed.
 
-For folder 6, the recording is not stored here because of its size (29 MB). Download it from https://zenodo.org/records/19827932 and save it in `6_Kiswahili/` under the name given in that folder's README.
+All the recordings, including that of folder 6, are stored in this repository, so that the 34 scripts run without any download.
 
 ## What each script does
 
