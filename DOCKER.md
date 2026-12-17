@@ -11,16 +11,16 @@ With these versions, all 34 scripts reproduce the figures of the book: the speak
 
 ## 1. Get the image
 
-**From the archive.** Download `Ushairi-1.0.0-docker-image.tar.gz` from the Zenodo record https://doi.org/10.5281/zenodo.23089282, then load it:
+**From the archive.** Download `Ushairi-1.1.0-docker-image.tar.gz` from the Zenodo record of version 1.1.0, reachable from https://doi.org/10.5281/zenodo.23089282, then load it:
 
 ```
-docker load -i Ushairi-1.0.0-docker-image.tar.gz
+docker load -i Ushairi-1.1.0-docker-image.tar.gz
 ```
 
 **Or rebuild it** from the root of this repository:
 
 ```
-docker build -t ushairi:1.0.0 .
+docker build -t ushairi:1.1.0 .
 ```
 
 ## 2. Run one script
@@ -28,7 +28,7 @@ docker build -t ushairi:1.0.0 .
 From the root of the repository, so that the figures are written into your own folders:
 
 ```
-docker run --rm -v "$PWD":/ushairi ushairi:1.0.0 python 1_Utenzi_wa_Rasi_Lghuli/Utenzi_wa_Rasi_Lghuli_Stanza28_Line4.py
+docker run --rm -v "$PWD":/ushairi ushairi:1.1.0 python 1_Utenzi_wa_Rasi_Lghuli/Utenzi_wa_Rasi_Lghuli_Stanza28_Line4.py
 ```
 
 The option `-v "$PWD":/ushairi` makes your folder visible inside the container: the script reads the recording from it and writes the figure and its caption into it.
@@ -36,17 +36,17 @@ The option `-v "$PWD":/ushairi` makes your folder visible inside the container: 
 ## 3. Run all the scripts
 
 ```
-docker run --rm -v "$PWD":/ushairi ushairi:1.0.0 bash -c 'for f in */*.py; do python "$f"; done'
+docker run --rm -v "$PWD":/ushairi ushairi:1.1.0 bash -c 'for f in */*.py; do python "$f"; done'
 ```
 
-The scripts of folder 6 need the recording of *Kiswahili!!*, which is now stored in `6_Kiswahili/` of this repository. The archived image 1.0.0 does not contain it: with that image, run the scripts from your own copy of the repository, as shown above.
+The scripts of folder 6 need the recording of *Kiswahili!!*, stored in `6_Kiswahili/`. Image 1.1.0 contains it; the earlier image 1.0.0 did not.
 
 ## Without your own copy of the repository
 
-The image also contains version 1.0.0 of the repository, with the recordings of folders 1 to 5. To work inside it:
+The image also contains version 1.1.0 of the repository, with the recordings of all six folders. To work inside it:
 
 ```
-docker run --rm -it ushairi:1.0.0
+docker run --rm -it ushairi:1.1.0
 ```
 
 This opens a shell in `/ushairi`. Figures produced there disappear when the container is closed, unless you copy them out with `docker cp`.
