@@ -45,7 +45,7 @@ jobs:
           curl -sS -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d "[{\"key\":\"$K\"}]" "$U" -o /dev/null -w "Create: %{http_code}\n"
           CODE=$(curl -sS -X PUT -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "$U/$K/content" -o /dev/null -w "%{http_code}")
           echo "Upload: $CODE"
-          if [ "$CODE" != "200" ]; then echo "Zenodo refused the file. Next attempt in 6 hours."; exit 0; fi
+          if [ "$CODE" != "200" ]; then echo "Zenodo refused the file (HTTP $CODE). Next attempt in 6 hours."; exit 1; fi
           curl -sS -X POST -H "Authorization: Bearer $TOKEN" "$U/$K/commit" -o /dev/null -w "Commit: %{http_code}\n"
 
           S=$(state); echo "State after: $S"
@@ -53,4 +53,6 @@ jobs:
             gh issue create --repo "$GITHUB_REPOSITORY" \
               --title "Le WAV de Kiswahili!! est envoyé dans le brouillon Zenodo 25339536" \
               --body "Envoi réussi, somme de contrôle vérifiée : md5:$MD5. Rien n'a été publié. Il reste à vérifier le brouillon puis à le publier : https://zenodo.org/uploads/25339536"
+          else
+            echo "The file was sent but its state is not as expected."; exit 1
           fi
