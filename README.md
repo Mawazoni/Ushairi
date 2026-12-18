@@ -12,8 +12,8 @@ This repository is one part of a set of linked deposits, gathered in the Zenodo 
 
 - **The book**, which states the questions, gives the analyses and prints the figures: https://doi.org/10.5281/zenodo.21720211 (section 9.2.7 describes all deposits).
 - **The Fatuma Shaaban Acoustic Corpus**, the formal readings of the classical poems analyzed in folders 1 to 5, with the reading sheets and the reading protocol: https://doi.org/10.5281/zenodo.22162387
-- **The recording of *Kiswahili!!*** read by its author, Sheikh Mahmud Ahmed Abdull Kadir (Ustadh Mau), in Lamu in 2005, analyzed in folder 6: https://zenodo.org/records/19827932
-- **The archived copy of this repository**, with a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.23089282
+- **The recording of *Kiswahili!!*** read by its author, Sheikh Mahmud Ahmed Abdull Kadir (Ustadh Mau), in Lamu in 2005, analyzed in folder 6. The original digital file is an MP3 file, extracted from the MiniDisc of the recording: https://zenodo.org/records/19827932. The scripts read a WAV conversion of it, stored in `6_Kiswahili/` and deposited on Zenodo: https://doi.org/10.5281/zenodo.25339536
+- **The archived copy of version 1.0.0 of this repository**, with a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.23089282
 
 The recordings of folders 1 to 5 are also stored here, next to the scripts that analyze them, so that you can work directly in this repository. The Zenodo copies are the reference copies; their checksums are given in each folder's README.
 
@@ -45,7 +45,7 @@ The scripts need Python 3 and three libraries, pinned in `requirements.txt` to t
 pip install -r requirements.txt
 ```
 
-To run the scripts in a fixed environment, with nothing to install but Docker, see `DOCKER.md`: the Docker image is archived on Zenodo with this version of the repository.
+To run the scripts in a fixed environment, with nothing to install but Docker, see `DOCKER.md`: the Docker image of version 1.0.0 is archived on Zenodo, and the image of the present version can be rebuilt from this repository.
 
 ## Running a script
 
