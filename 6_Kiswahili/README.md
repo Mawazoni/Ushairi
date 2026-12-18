@@ -6,7 +6,16 @@ In the book, these analyses belong to section 9.3.1 (the method illustrated), Ca
 
 ## The recording
 
-The recording analyzed here is the poet's own reading, stored in this folder as `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav` (WAV, 29 MB). Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file. The original digital file of this reading is an MP3 file, extracted from the MiniDisc of the 2005 recording and deposited on Zenodo, https://zenodo.org/records/19827932; the WAV file stored here was converted from it for Praat, and the scripts read it.
+The recording analyzed here is the poet's own reading, stored in this folder as `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav` (WAV, 29 MB). Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file.
+
+Archival chain of this file:
+
+1. The reading was recorded in Lamu in September–October 2005 on a MiniDisc, the Blue volume of the fieldwork, track 2.
+2. The MiniDisc was copied onto an audio CD, and the CD was ripped on 20 October 2009 into WMA files, Windows Media Audio 9, 128 kbit/s, 44.1 kHz, stereo, archived on Zenodo: https://doi.org/10.5281/zenodo.19828379. The reading runs from 06:53 to 12:21 of track 2, `02 Piste 2.wma`.
+3. To work on the poem and disseminate it, this passage was extracted into an MP3 file, 128 kbit/s, 44.1 kHz, stereo, deposited on Zenodo: https://zenodo.org/records/19827932.
+4. For analysis in Praat, the MP3 file was converted into the WAV file stored here, 16-bit PCM, 44.1 kHz, mono, deposited on Zenodo: https://doi.org/10.5281/zenodo.25339536.
+
+A comparison of the signals confirms each step: the MP3 file matches the passage of the WMA file with a correlation of 0.9999, and the WAV file is identical, sample for sample, to the MP3 file decoded and mixed down to mono. Each lossy compression has removed some information, mainly above about 16 kHz; the pitch, intensity, and duration measurements made by the scripts lie far below this range.
 
 ## The scripts
 

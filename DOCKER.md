@@ -14,7 +14,7 @@ With these versions, all 34 scripts reproduce the figures of the book: the speak
 **Rebuild it** from the root of this repository:
 
 ```
-docker build -t ushairi:1.1.1 .
+docker build -t ushairi:1.1.2 .
 ```
 
 **Or take the archived image.** The image archived on Zenodo, `Ushairi-1.0.0-docker-image.tar.gz`, belongs to version 1.0.0 of the repository: https://doi.org/10.5281/zenodo.23089282. It runs all the scripts, but it does not contain the recording of *Kiswahili!!*, which folder 6 needs (see section 3). Load it with:
@@ -23,14 +23,14 @@ docker build -t ushairi:1.1.1 .
 docker load -i Ushairi-1.0.0-docker-image.tar.gz
 ```
 
-and write `ushairi:1.0.0` instead of `ushairi:1.1.1` in the commands below.
+and write `ushairi:1.0.0` instead of `ushairi:1.1.2` in the commands below.
 
 ## 2. Run one script
 
 From the root of the repository, so that the figures are written into your own folders:
 
 ```
-docker run --rm -v "$PWD":/ushairi ushairi:1.1.1 python 1_Utenzi_wa_Rasi_Lghuli/Utenzi_wa_Rasi_Lghuli_Stanza28_Line4.py
+docker run --rm -v "$PWD":/ushairi ushairi:1.1.2 python 1_Utenzi_wa_Rasi_Lghuli/Utenzi_wa_Rasi_Lghuli_Stanza28_Line4.py
 ```
 
 The option `-v "$PWD":/ushairi` makes your folder visible inside the container: the script reads the recording from it and writes the figure and its caption into it.
@@ -38,7 +38,7 @@ The option `-v "$PWD":/ushairi` makes your folder visible inside the container: 
 ## 3. Run all the scripts
 
 ```
-docker run --rm -v "$PWD":/ushairi ushairi:1.1.1 bash -c 'for f in */*.py; do python "$f"; done'
+docker run --rm -v "$PWD":/ushairi ushairi:1.1.2 bash -c 'for f in */*.py; do python "$f"; done'
 ```
 
 The scripts of folder 6 need the recording of *Kiswahili!!*, stored in `6_Kiswahili/`. An image rebuilt from version 1.1.0 or later contains it; the archived image 1.0.0 does not, so with that image, download the WAV file from https://doi.org/10.5281/zenodo.25339536 into `6_Kiswahili/` of your own copy of the repository and mount it with `-v`.
@@ -48,7 +48,7 @@ The scripts of folder 6 need the recording of *Kiswahili!!*, stored in `6_Kiswah
 An image rebuilt from this repository also contains a copy of the repository itself, with the recordings of all six folders. To work inside it:
 
 ```
-docker run --rm -it ushairi:1.1.1
+docker run --rm -it ushairi:1.1.2
 ```
 
 This opens a shell in `/ushairi`. Figures produced there disappear when the container is closed, unless you copy them out with `docker cp`.
