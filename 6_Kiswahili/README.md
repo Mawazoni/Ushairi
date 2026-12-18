@@ -6,7 +6,7 @@ In the book, these analyses belong to section 9.3.1 (the method illustrated), Ca
 
 ## The recording
 
-The recording analyzed here is the poet's own reading, stored in this folder as `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav` (WAV, 29 MB). Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file. A compressed MP3 copy of the same reading is deposited on Zenodo, https://zenodo.org/records/19827932; the scripts need the WAV file stored here.
+The recording analyzed here is the poet's own reading, stored in this folder as `KiswahiliapoemreadbyitsauthorSheikhMahmudAhmedAbdullKadir.wav` (WAV, 29 MB). Its md5 checksum, `3cc2da1fb6b45905aa4bbc836ecb599a`, lets you check that you have the same file. The original digital file of this reading is an MP3 file, extracted from the MiniDisc of the 2005 recording and deposited on Zenodo, https://zenodo.org/records/19827932; the WAV file stored here was converted from it for Praat, and the scripts read it.
 
 ## The scripts
 
