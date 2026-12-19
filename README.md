@@ -28,7 +28,7 @@ This repository is one part of a set of linked deposits, gathered in the Zenodo 
 figures/                   34 figures  the reference figures of the book, with their captions
 ```
 
-Each folder is named after the recording it contains, without its extension, and has its own README. That README describes the poem and its source edition, and lists for each script the line it measures, its lexical and auditory readings, and the page of the printed book where its figure appears. These recordings are copies of those deposited on Zenodo, which holds the reference copies; each folder's README gives their checksums.
+Each folder is named after the recording it contains, without its extension, and has its own README. That README describes the poem and its source edition, and lists for each script the line it measures, its lexical and auditory readings, and the page of the printed book where its figure appears. The same recordings are deposited on Zenodo, which serves as their archival reference; each folder's README gives their checksums, so that both can be checked against each other.
 
 ## Reference figures
 
