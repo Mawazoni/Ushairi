@@ -13,10 +13,10 @@ This repository is one part of a set of linked deposits, gathered in the Zenodo 
 - **The book**, which states the questions, gives the analyses and prints the figures: https://doi.org/10.5281/zenodo.21720211 (section 9.2.7 describes all deposits).
 - **The Fatuma Shaaban Acoustic Corpus**, the formal readings of the classical poems analyzed in folders 1 to 5, with the reading sheets and the reading protocol: https://doi.org/10.5281/zenodo.22162387
 - **The recording of *Kiswahili!!*** read by its author, Sheikh Mahmud Ahmed Abdull Kadir (Ustadh Mau), in Lamu in 2005, analyzed in folder 6. It was recorded on a MiniDisc, copied onto an audio CD, and ripped into a WMA file, archived on Zenodo: https://doi.org/10.5281/zenodo.19828379. The reading was extracted from that file into an MP3 file: https://zenodo.org/records/19827932. The scripts read a WAV conversion of the MP3 file, stored in `6_Kiswahili/` and deposited on Zenodo: https://doi.org/10.5281/zenodo.25339536
-- **The archived copy of version 1.0.0 of this repository**, with a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.23089282
-- **The archived copy of version 1.1.2 of this repository**, self-contained: the same scripts as version 1.0.0, with all the recordings, including the WAV file of *Kiswahili!!*, the 34 reference figures of the book, and the same Docker image: https://doi.org/10.5281/zenodo.25416993
+- **The archived copy of version 1.1.2 of this repository**, self-contained: all the recordings, including the WAV file of *Kiswahili!!*, the 34 reference figures of the book, and a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.25416993
+- **The archived copy of version 1.0.0**, the version cited in the printed book. Its scripts are identical to those of version 1.1.2; the only difference is that it does not include the WAV file of *Kiswahili!!*, which version 1.1.2 added so that the repository is self-contained: https://doi.org/10.5281/zenodo.23089282
 
-The recordings of folders 1 to 5 are also stored here, next to the scripts that analyze them, so that you can work directly in this repository. The Zenodo copies are the reference copies; their checksums are given in each folder's README.
+All the recordings listed above that the scripts analyze, the readings of folders 1 to 5 and the WAV file of folder 6, are also stored in this repository, each next to the scripts that read it, so the scripts run here without any download from Zenodo. The Zenodo records hold the reference copies; their checksums are given in each folder's README.
 
 ## Contents
 
