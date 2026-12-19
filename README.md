@@ -14,6 +14,7 @@ This repository is one part of a set of linked deposits, gathered in the Zenodo 
 - **The Fatuma Shaaban Acoustic Corpus**, the formal readings of the classical poems analyzed in folders 1 to 5, with the reading sheets and the reading protocol: https://doi.org/10.5281/zenodo.22162387
 - **The recording of *Kiswahili!!*** read by its author, Sheikh Mahmud Ahmed Abdull Kadir (Ustadh Mau), in Lamu in 2005, analyzed in folder 6. It was recorded on a MiniDisc, copied onto an audio CD, and ripped into a WMA file, archived on Zenodo: https://doi.org/10.5281/zenodo.19828379. The reading was extracted from that file into an MP3 file: https://zenodo.org/records/19827932. The scripts read a WAV conversion of the MP3 file, stored in `6_Kiswahili/` and deposited on Zenodo: https://doi.org/10.5281/zenodo.25339536
 - **The archived copy of version 1.0.0 of this repository**, with a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.23089282
+- **The archived copy of version 1.1.2 of this repository**, self-contained: the same scripts as version 1.0.0, with all the recordings, including the WAV file of *Kiswahili!!*, the 34 reference figures of the book, and the same Docker image: https://doi.org/10.5281/zenodo.25416993
 
 The recordings of folders 1 to 5 are also stored here, next to the scripts that analyze them, so that you can work directly in this repository. The Zenodo copies are the reference copies; their checksums are given in each folder's README.
 
@@ -45,7 +46,7 @@ The scripts need Python 3 and three libraries, pinned in `requirements.txt` to t
 pip install -r requirements.txt
 ```
 
-To run the scripts in a fixed environment, with nothing to install but Docker, see `DOCKER.md`: the Docker image of version 1.0.0 is archived on Zenodo, and the image of the present version can be rebuilt from this repository.
+To run the scripts in a fixed environment, with nothing to install but Docker, see `DOCKER.md`: the Docker image of version 1.0.0 is archived on Zenodo, with versions 1.0.0 and 1.1.2, and the image of the present version can be rebuilt from this repository.
 
 ## Running a script
 
@@ -95,7 +96,9 @@ Please cite the book, and this software archive if you use the scripts:
 
 Roy, M. (2026). *The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry. A Manifesto for Data-Driven Models for the Utenzi, Wimbo, and Shairi Meters*. DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.21720211
 
-Roy, M. (2026). *Ushairi: Acoustic verification scripts for The Procrustean Bed* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23089282
+Roy, M. (2026). *Ushairi: Acoustic verification scripts for The Procrustean Bed* (Version 1.1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25416993
+
+The book cites version 1.0.0 of the scripts: Roy, M. (2026). *Ushairi: Acoustic verification scripts for The Procrustean Bed* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23089282
 
 ## Author
 

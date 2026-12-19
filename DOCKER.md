@@ -17,7 +17,7 @@ With these versions, all 34 scripts reproduce the figures of the book: the speak
 docker build -t ushairi:1.1.2 .
 ```
 
-**Or take the archived image.** The image archived on Zenodo, `Ushairi-1.0.0-docker-image.tar.gz`, belongs to version 1.0.0 of the repository: https://doi.org/10.5281/zenodo.23089282. It runs all the scripts, but it does not contain the recording of *Kiswahili!!*, which folder 6 needs (see section 3). Load it with:
+**Or take the archived image.** The image archived on Zenodo, `Ushairi-1.0.0-docker-image.tar.gz`, belongs to version 1.0.0 of the repository: https://doi.org/10.5281/zenodo.23089282. The same image accompanies the archive of version 1.1.2: https://doi.org/10.5281/zenodo.25416993. It runs all the scripts, but it does not contain the recording of *Kiswahili!!*, which folder 6 needs (see section 3). Load it with:
 
 ```
 docker load -i Ushairi-1.0.0-docker-image.tar.gz

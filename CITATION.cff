@@ -10,7 +10,14 @@ authors:
     affiliation: "DL2A Buluu Publishing"
 repository-code: "https://github.com/Mawazoni/Ushairi"
 license: MIT
-doi: "10.5281/zenodo.23089282"
+doi: "10.5281/zenodo.25416993"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25416993"
+    description: "Zenodo archive of version 1.1.2"
+  - type: doi
+    value: "10.5281/zenodo.23089282"
+    description: "Zenodo archive of version 1.0.0, cited in the book"
 version: "1.1.2"
 date-released: "2026-12-18"
 keywords:
