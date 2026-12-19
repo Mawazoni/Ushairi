@@ -16,8 +16,6 @@ This repository is one part of a set of linked deposits, gathered in the Zenodo 
 - **The archived copy of version 1.1.2 of this repository**, self-contained: all the recordings, including the WAV file of *Kiswahili!!*, the 34 reference figures of the book, and a Docker image that preserves the software environment over the long term: https://doi.org/10.5281/zenodo.25416993
 - **The archived copy of version 1.0.0**, the version cited in the printed book. Its scripts are identical to those of version 1.1.2. Version 1.1.2 added the WAV file of *Kiswahili!!*, so that the repository is self-contained, and the folder of reference figures: https://doi.org/10.5281/zenodo.23089282
 
-All the recordings listed above that the scripts analyze, the readings of folders 1 to 5 and the WAV file of folder 6, are also stored in this repository, each next to the scripts that read it, so the scripts run here without any download from Zenodo. The Zenodo records hold the reference copies; their checksums are given in each folder's README.
-
 ## Contents
 
 ```
@@ -30,7 +28,7 @@ All the recordings listed above that the scripts analyze, the readings of folder
 figures/                   34 figures  the reference figures of the book, with their captions
 ```
 
-Each folder is named after the recording it contains, without its extension, and has its own README. That README describes the poem and its source edition, and lists for each script the line it measures, its lexical and auditory readings, and the page of the printed book where its figure appears.
+Each folder is named after the recording it contains, without its extension, and has its own README. That README describes the poem and its source edition, and lists for each script the line it measures, its lexical and auditory readings, and the page of the printed book where its figure appears. These recordings are copies of those deposited on Zenodo, which holds the reference copies; each folder's README gives their checksums.
 
 ## Reference figures
 
