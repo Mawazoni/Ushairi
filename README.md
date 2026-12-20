@@ -1,4 +1,5 @@
 # Ushairi: acoustic verification scripts for *The Procrustean Bed*
+[![Software DOI](https://img.shields.io/badge/Software%20DOI-10.5281%2Fzenodo.25416993-blue.svg)](https://doi.org/10.5281/zenodo.25416993) [![Book DOI](https://img.shields.io/badge/Book%20DOI-10.5281%2Fzenodo.21720211-blue.svg)](https://doi.org/10.5281/zenodo.21720211) [![HAL](https://img.shields.io/badge/HAL-hal--05801863-00539C.svg)](https://hal.science/hal-05801863) [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![Data & Docs: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Python 3](https://img.shields.io/badge/Python-3-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/) [![Docker](https://img.shields.io/badge/Docker-ready-2496ED.svg?logo=docker&logoColor=white)](DOCKER.md)
 
 *Ushairi* is the Swahili word for poetry. This repository contains the Python scripts that produce the acoustic figures of the book:
 
